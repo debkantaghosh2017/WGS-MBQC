@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these codes or data, please cite the article listed under preferred-citation."
+title: "Codes and data for: Measurement-based quantum computation with variable-range interacting systems"
+type: software
+version: "1.0"
+license: MIT
+authors:
+  - family-names: Ghosh
+    given-names: Debkanta
+    affiliation: Harish-Chandra Research Institute
+  - family-names: Agarwal
+    given-names: Keshav Das
+    affiliation: Harish-Chandra Research Institute
+  - family-names: Halder
+    given-names: Pritam
+    affiliation: Harish-Chandra Research Institute
+  - family-names: Sen (De)
+    given-names: Aditi
+    affiliation: Harish-Chandra Research Institute
+preferred-citation:
+  type: article
+  title: "Measurement-based quantum computation with variable-range interacting systems"
+  journal: "Quantum Science and Technology"
+  authors:
+    - family-names: Ghosh
+      given-names: Debkanta
+      affiliation: Harish-Chandra Research Institute
+    - family-names: Agarwal
+      given-names: Keshav Das
+      affiliation: Harish-Chandra Research Institute
+    - family-names: Halder
+      given-names: Pritam
+      affiliation: Harish-Chandra Research Institute
+    - family-names: Sen (De)
+      given-names: Aditi
+      affiliation: Harish-Chandra Research Institute
